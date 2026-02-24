@@ -1,0 +1,41 @@
+body{
+    text-align: center;
+    animation: bgColor 5s ease-in infinite;
+}
+
+h1::after{
+    content: "";
+    animation: headChange 3s ease-in infinite;
+}
+
+@keyframes headChange{
+    0% {
+        content: "I am Designer.";
+        color: #B7AD99;
+        font-family: sans-serif;
+        
+    }
+    50% {
+        content: "I am Developer.";
+        color: #FAFAFF;
+        font-family: cursive;
+    }
+    100% {
+        content: "I am Full Stack Developer.";
+        color: #9C89B8;
+        font-family: Times New Roman;
+
+    }
+}
+
+@keyframes bgColor{
+    0% {
+        background-color: #FF4365;
+    }
+    50% {
+        background-color: #FF4365;
+    }
+    100% {
+        background-color: #FF4365;
+    }
+}
